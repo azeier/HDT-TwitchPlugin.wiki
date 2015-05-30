@@ -1,4 +1,3 @@
-# Commands
 ## !deck  
 Returns information about the currently active (selected) deck.  
 Arena: `Current arena run ({class}): {win-loss}, DeckList: {url}` [url not yet implemented]  
