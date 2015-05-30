@@ -1,1 +1,2 @@
-Welcome to the HDT-TwitchPlugin wiki!
+##General
+All commands linking decks require HDT to be synced with HearthStats.
